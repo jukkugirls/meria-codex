@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b0a12">
+<title>MERIA — the living codex</title>
+<style>
+:root{
+  --ink:#0b0a12; --ink2:#141122; --line:#2a2340;
+  --gold:#e8b64c; --gold2:#f6d488; --pewe:#f4efe6;
+  --muted:#9d93b5; --red:#c8354a; --violet:#8a6fd6; --blue:#4d8fd6;
+  --green:#57a06a; --pink:#e07a9a;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:radial-gradient(1200px 600px at 50% -10%,#1d1633 0%,var(--ink) 55%);
+  color:var(--pewe);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  line-height:1.55;-webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px 90px}
+h1,h2,h3,.serif{font-family:ui-serif,Georgia,"Times New Roman",serif;letter-spacing:.01em}
+header{padding:34px 0 8px;text-align:center}
+.kicker{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:30px;margin:10px 0 4px;color:var(--gold2);font-weight:600}
+.sub{font-size:13px;color:var(--muted);margin:0}
+nav{
+  position:sticky;top:0;z-index:20;background:rgba(11,10,18,.86);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);margin:22px -18px 0;padding:9px 18px;
+  display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;
+}
+nav::-webkit-scrollbar{display:none}
+nav a{
+  flex:0 0 auto;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--muted);text-decoration:none;padding:6px 11px;border-radius:999px;
+  border:1px solid transparent;white-space:nowrap;
+}
+nav a:active{color:var(--gold2);border-color:var(--line)}
+section{padding:34px 0 6px;border-bottom:1px solid rgba(42,35,64,.55)}
+section:last-child{border-bottom:0}
+h2{font-size:21px;margin:0 0 4px;color:var(--gold)}
+h2 .num{font-size:11px;letter-spacing:.3em;color:var(--muted);display:block;margin-bottom:7px;font-family:-apple-system,sans-serif}
+.lede{color:var(--muted);font-size:14px;margin:6px 0 18px}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));
+  border:1px solid var(--line);border-radius:16px;padding:18px}
+.today{border-color:rgba(232,182,76,.42);background:linear-gradient(160deg,rgba(232,182,76,.12),rgba(232,182,76,.02))}
+.today .big{font-size:34px;font-family:ui-serif,Georgia,serif;color:var(--gold2);margin:2px 0 0;line-height:1.15}
+.today .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--pewe);
+  border:1px solid var(--line);border-radius:999px;padding:5px 11px;background:rgba(0,0,0,.25)}
+.chip b{color:var(--gold2);font-weight:600}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.mcell{border:1px solid var(--line);border-radius:13px;padding:12px;background:rgba(0,0,0,.22)}
+.mcell.on{border-color:var(--gold);background:linear-gradient(160deg,rgba(232,182,76,.16),rgba(232,182,76,.03))}
+.mcell .n{font-size:10px;color:var(--muted);letter-spacing:.2em}
+.mcell .w{font-family:ui-serif,Georgia,serif;font-size:16px;color:var(--pewe);margin-top:2px}
+.mcell .v{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;margin-top:2px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:10px}
+th{text-align:left;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);padding:0 0 8px;font-weight:600}
+td{padding:9px 0;border-top:1px solid rgba(42,35,64,.7);vertical-align:top}
+td.w{font-family:ui-serif,Georgia,serif;font-size:15px;color:var(--gold2);white-space:nowrap;padding-right:12px}
+td.p{color:var(--muted);font-size:12px;white-space:nowrap;padding-right:12px}
+.word{border:1px solid var(--line);border-radius:16px;padding:20px;text-align:center;background:linear-gradient(160deg,rgba(232,182,76,.1),transparent)}
+.word .w{font-family:ui-serif,Georgia,serif;font-size:30px;color:var(--gold2);letter-spacing:.02em}
+.word .p{font-size:13px;color:var(--muted);margin-top:4px}
+.word .m{font-size:15px;margin-top:10px}
+.prayer{font-family:ui-serif,Georgia,serif;font-size:16px;line-height:1.9}
+.prayer span{display:block}
+.prayer .ashe{color:var(--gold2);margin-top:12px;letter-spacing:.06em}
+ol,ul{padding-left:20px;margin:10px 0}
+li{margin:7px 0;font-size:14px}
+li b{color:var(--gold2);font-weight:600}
+.tree{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;line-height:1.85;color:var(--muted);
+  white-space:pre;overflow-x:auto;border-left:2px solid var(--line);padding-left:14px;margin-top:12px}
+.tree b{color:var(--gold2);font-weight:600}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:12px;
+  padding:14px 16px;border:1px solid var(--line);border-radius:14px;margin-bottom:9px;
+  color:var(--pewe);text-decoration:none;background:rgba(0,0,0,.22);font-size:14px}
+.links a span.arrow{color:var(--gold);font-size:16px}
+.links a small{display:block;color:var(--muted);font-size:11.5px;margin-top:2px}
+.note{font-size:12px;color:var(--muted);margin-top:14px;border-left:2px solid var(--gold);padding-left:12px}
+footer{text-align:center;padding:30px 0 10px;color:var(--muted);font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.d{display:flex;gap:10px;align-items:baseline}
+.d .dw{font-family:ui-serif,Georgia,serif;color:var(--gold2);min-width:104px;font-size:14.5px}
+.d .dc{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.14em;min-width:62px}
+</style>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MERIA">
+<meta name="theme-color" content="#14110F">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">Meria &middot; the living codex</div>
+  <h1>MERIA</h1>
+  <p class="sub">One calendar. One way. Today, kept out loud.</p>
+</header>
+
+<nav>
+  <a href="#today">Today</a>
+  <a href="#calendar">Calendar</a>
+  <a href="#holydays">Holy Days</a>
+  <a href="#prayer">Prayer</a>
+  <a href="#practice">Practice</a>
+  <a href="#word">Word</a>
+  <a href="#dictionary">Dictionary</a>
+  <a href="#spells">Grimoire</a>
+  <a href="#lineage">Lineage</a>
+  <a href="#oldworld">The old world</a>
+  <a href="#gods">Gods</a>
+  <a href="#links">Links</a>
+</nav>
+
+<section id="today">
+  <h2><span class="num">01 &middot; right now</span>Today on Meria</h2>
+  <p class="lede">Your clock and the planet's clock, side by side. This page reads the date on your phone, so it is never out of date.</p>
+  <div class="card today">
+    <div class="kicker" id="earth">—</div>
+    <p class="big" id="mdate">—</p>
+    <div class="row">
+      <span class="chip">Day <b id="mday">—</b></span>
+      <span class="chip">Month <b id="mmonth">—</b></span>
+      <span class="chip">Year <b id="myear">—</b></span>
+      <span class="chip">Week <b id="mweek">—</b></span>
+      <span class="chip">Season <b id="mseason">—</b></span>
+      <span class="chip">Watch <b id="mwatch">—</b></span>
+    </div>
+    <p class="note" id="virtue">—</p>
+  </div>
+  <p class="note">The planet runs a <b>ten month year</b> and a <b>six day week</b>. Ten months of thirty-six days, then the five Note Days at the end, one for each singing planet: 365 days, the same length as an Earth year. The week is six days, and this is the rounding that finally closes: <b>36 divides by 6 exactly</b>, so every month is six whole weeks, ten months is sixty weeks, and nothing is left over. The five Note Days sit outside the week entirely, belonging to no month and no week. New year is <b>KURO-NOCHA</b>, the dark night, when the veil is thinnest and the year resets.</p>
+</section>
+
+<section id="calendar">
+  <h2><span class="num">02 &middot; the year</span>The ORIBA</h2>
+  <p class="lede">Ten months, each one a virtue you live for thirty-six days. You do not learn the word and move on. You keep it.</p>
+  <div class="grid" id="mgrid"></div>
+  <h3 style="margin:26px 0 2px;font-size:16px;color:var(--gold)">The six day week, and its colors</h3>
+  <table>
+    <tr><th>Day</th><th>Color</th><th>What it is</th></tr>
+    <tr><td class="w">JUAWA</td><td class="p">ORO gold</td><td>The sun, the source, the shine. Day one, the week opens on light</td></tr>
+    <tr><td class="w">DORAWA</td><td class="p">BULU blue</td><td>Water, movement, beginnings. The lowest note of the barrier</td></tr>
+    <tr><td class="w">RENAWA</td><td class="p">VIOWA violet</td><td>Voice, glamour, the second song</td></tr>
+    <tr><td class="w">MIRAWA</td><td class="p">ROWA crimson</td><td>The grown day. You wear red on MIRAWA. The eye of the chord</td></tr>
+    <tr><td class="w">SOLAWA</td><td class="p">FENA pink</td><td>Play, sweetness. The note that lifts</td></tr>
+    <tr><td class="w">LAKAWA</td><td class="p">JANI green</td><td>Life, the body, the earth under your feet. The week closes in rest</td></tr>
+  </table>
+  <p class="note">Six days, and the six of them are the sun and the five singing planets in order: JUA, then DORA, RENA, MIRA, SOLA, LAKA. MWEZA, the moon, is not a day of the week. She keeps the night the week rests in, which is why the sky goes quiet before JUAWA comes back around.</p>
+  <h3 style="margin:26px 0 2px;font-size:16px;color:var(--gold)">The four seasons of the tone</h3>
+  <ol>
+    <li><b>TA-NAMI</b>, the strike. Months 1 and 2. Rains, beginnings, the year's first sound.</li>
+    <li><b>SO-NAMI</b>, the sustain. Months 3 to 5. Longest light, loudest life.</li>
+    <li><b>FE-NAMI</b>, the falling. Months 6 to 8. Harvest, gold light, gathering.</li>
+    <li><b>SHI-NAMI</b>, the still. Months 9 and 10. Rest, reflection, the quiet month.</li>
+  </ol>
+  <h3 style="margin:26px 0 2px;font-size:16px;color:var(--gold)">The harmony, and why nothing drifts</h3>
+  <p class="note">Earth's oldest reckoning was built the same way, before the Gregorian change straightened it out into twelve uneven months. Ten months, not twelve. A week that was counted out loud rather than nailed to a fixed number. And five days a year that belonged to no month at all, the out-of-time days the old Egyptians kept for the gods' birthdays. Every piece divided cleanly, and the year came out the same length as the sky demanded.</p>
+  <p class="note">Ours is the same instinct, kept whole. <b>Ten months of thirty-six days. Six days to a week. Five note days outside both.</b> Thirty-six divides by six with nothing left over, so every month is exactly six weeks. Ten months is exactly sixty weeks. Sixty weeks of six days is 360, and the five note days make 365, which is an Earth year to the day. Every month opens on <b>JUAWA</b>, the light, and every month closes on <b>LAKAWA</b>, the rest. No month starts mid-week. No week straddles a month. No leap day, no thirteenth month, nothing owed and nothing owed back.</p>
+  <p class="note">That is the harmony: the days, the weeks, the months, the notes and the year all agree with each other and with the ground you are standing on. The five note days are the seam. They belong to no month and no week, which is exactly why nothing can be required of you on them.</p>
+</section>
+
+<section id="holydays">
+  <h2><span class="num">03 &middot; the holy days</span>What we keep</h2>
+  <p class="lede">Nothing here is a renamed Earth holiday. Ours are built from what we actually believe, and if one lands near something familiar, that is a shape, not a borrowing.</p>
+  <table id="holytable"></table>
+  <p class="note">Kids lane gets the bright version of every one of these. The adult lane gets the after-hours version of the same night. One calendar, two veils.</p>
+</section>
+
+<section id="prayer">
+  <h2><span class="num">04 &middot; the belief</span>The invocation</h2>
+  <p class="lede">Spoken standing, palms open at the chest, rising. Breathe in on the first line, out on each name.</p>
+  <div class="card prayer">
+    <span>I pray upon wellness.</span>
+    <span>I pray upon love.</span>
+    <span>I pray upon peace.</span>
+    <span>I pray upon harmony.</span>
+    <span>I pray upon generosity.</span>
+    <span>I pray upon the sun that rises without being asked.</span>
+    <span>I pray upon the universe, and every manifestation in it.</span>
+    <span>I manifest my life into existence.</span>
+    <span class="ashe">Ashe. Ashe. And so it is.</span>
+  </div>
+  <h3 style="margin:24px 0 2px;font-size:16px;color:var(--gold)">In JUKKU</h3>
+  <p style="font-size:14px;color:var(--pewe)">Sunkora, mahaba, sala, sunduri-hewa, zawa, awa. Nayaa. Ashe. Ashe. And so it is.</p>
+  <table>
+    <tr><th>JUKKU</th><th>Say it</th><th>English</th></tr>
+    <tr><td class="w">SUNKORA</td><td class="p">soon-KOH-rah</td><td>wellness</td></tr>
+    <tr><td class="w">MAHABA</td><td class="p">mah-HAH-bah</td><td>love</td></tr>
+    <tr><td class="w">SALA</td><td class="p">SAH-lah</td><td>peace</td></tr>
+    <tr><td class="w">SUNDURI-HEWA</td><td class="p">soon-DOO-ree HEW-ah</td><td>harmony</td></tr>
+    <tr><td class="w">ZAWA</td><td class="p">ZAH-wah</td><td>generosity</td></tr>
+    <tr><td class="w">AWA</td><td class="p">AH-wah</td><td>sun</td></tr>
+  </table>
+  <p class="note">We pray to the source that made everything, not to a ruler. The deities exist in the world the way the ocean exists. Nobody is required to kneel to the ocean.</p>
+</section>
+
+<section id="practice">
+  <h2><span class="num">05 &middot; the daily work</span>Seven minutes</h2>
+  <p class="lede">Same every morning. Nothing here can be failed.</p>
+  <ol>
+    <li><b>Breath.</b> Three slow breaths, eyes closed.</li>
+    <li><b>Third eye.</b> Rest your attention between the brows. Do not force it.</li>
+    <li><b>Chakra ladder.</b> Base to crown, one breath per center, the month's word at each one.</li>
+    <li><b>Kinetic flow.</b> Standing, hands open, slow circles with the breath. Move with the planet, not against it. The planet does the work.</li>
+    <li><b>Naming.</b> Say out loud one thing you are manifesting. Then the invocation.</li>
+    <li><b>Food after.</b> Greens, water, fish, roots, whole things. Prevention over cure.</li>
+    <li><b>One generous act.</b> Small. Daily. Generosity is a practice, not a mood.</li>
+  </ol>
+  <h3 style="margin:22px 0 2px;font-size:16px;color:var(--gold)">The evening close</h3>
+  <p style="font-size:14px">Name one thing that went right. Name the person you were kindest to. Put the month's word on the day: how did you live it, and where did you miss. Then the invocation again, quieter, and let the day close.</p>
+</section>
+
+<section id="word">
+  <h2><span class="num">06 &middot; today's word</span>One a day, no repasting</h2>
+  <p class="lede">This page picks the word itself from the date. Open it tomorrow and it has already moved.</p>
+  <div class="word">
+    <div class="w" id="todword">—</div>
+    <div class="p" id="todpron">—</div>
+    <div class="m" id="todmean">—</div>
+  </div>
+  <p class="note" id="todcount">—</p>
+</section>
+
+<section id="dictionary">
+  <h2><span class="num">07 &middot; the dictionary</span>Growing</h2>
+  <p class="lede">Every word unlocked so far. The list grows on its own each day, so you never have to paste anything in again.</p>
+  <table id="dicttable"></table>
+  <p class="note">The street book is separate and 21+ only. Nothing from it ever appears in the 13+ lane or the kids channel.</p>
+</section>
+
+<section id="spells">
+  <h2><span class="num">08 &middot; the grimoire</span>What we have in store</h2>
+  <p class="lede">A spell on Meria is not a trick. It is a word said on purpose, at the right hour, with the body agreeing. Seven so far.</p>
+  <ol id="spelllist"></ol>
+  <p class="note">First draft of the grimoire. Say the word for one of these and I will write the full rite, the hour, and what to do with the hands.</p>
+</section>
+
+<section id="lineage">
+  <h2><span class="num">09 &middot; lineage</span>Sound to species</h2>
+  <p class="lede">The planet's whole family tree, from the first note to the people walking the Pleasure District tonight.</p>
+  <div class="tree" id="tree"></div>
+  <h3 style="margin:24px 0 2px;font-size:16px;color:var(--gold)">How a sound became a gene</h3>
+  <p style="font-size:14px">The first thing was not matter, it was a note held too long to stay air. A tone with a shape is a wave; a wave that repeats is a pattern; a pattern that remembers itself is a gene. That is the whole doctrine, and it is why the planet tunes instruments the way other worlds tune engines. Every species on Meria is a note that kept going: the wing people of Erreless are the high notes, the gilled people of Gralaya are the low ones, the dragonites carry the hot middle, and the immortals carry the note that never resolves.</p>
+  <h3 style="margin:22px 0 2px;font-size:16px;color:var(--gold)">The Earth branch</h3>
+  <p style="font-size:14px">Meria was seeded from Earth when the crossing was still open. The bridge frayed, Earth forgot, and the planet kept singing without us. Every family here can still name the place it came from, which is why <b>PAKTAWA</b> is the holiest day of the year. Remembering is the religion.</p>
+</section>
+
+<section id="oldworld">
+  <h2><span class="num">10 &middot; the old world</span>Before the ban</h2>
+  <p class="lede">Meria is not a new world. It is an old one, in another galaxy, and it is not a memory. It is running now.</p>
+
+  <h3 style="margin:22px 0 2px;font-size:16px;color:var(--gold)">Time out here is not a line</h3>
+  <p style="font-size:14px">This galaxy transcends time. What Earth calls ancient can still be happening, and what Earth calls now can arrive before it was sent. So the planet is not a story about the past and it is not a prophecy about the future. It is another place in the same present moment, and both are true at once.</p>
+
+  <h3 style="margin:22px 0 2px;font-size:16px;color:var(--gold)">Earth used to travel</h3>
+  <p style="font-size:14px">Before the ban, Earthlings crossed the galaxies for multitudes of years, and not as tourists. Ships went out, families went out, whole populations migrated and settled on other planets in other star systems. <b>Meria holds those remnants.</b> The ones who stayed. The ones born out here who have never seen the place their name comes from. The ones who remember a home they are not allowed to reach.</p>
+
+  <h3 style="margin:22px 0 2px;font-size:16px;color:var(--gold)">Then Earth was cut off</h3>
+  <p style="font-size:14px">Earth was banned from intergalactic travel. The knowledge went with the ban: other countries, other races, other planetary star systems, other beings, other peoples. Not lost. <b>Removed.</b> Earthlings were left believing they were alone under a small sky, and the record of who they had already become out here was taken out of their hands.</p>
+  <p style="font-size:14px">That erasure is one of the reasons so much of Earth is banned and outlawed on Meria. Anything from Earth is a live wire back to a place that was severed on purpose, and the people who cut it do not want it humming.</p>
+
+  <h3 style="margin:22px 0 2px;font-size:16px;color:var(--gold)">The cut was never clean</h3>
+  <p style="font-size:14px">It seeps. There are cracks in time and space, and the cracks surface in cyberspace, which is the one place both worlds can touch without a ship. <b>Beaming</b> is how the girls move through those cracks, and it is why some of them can see through the seam: a feed that did not come from here, a song with no author, a face with no birth record. The girls who know, know the ban was deliberate.</p>
+  <p style="font-size:14px"><b>Nobody on the planet knew it was on purpose.</b> That is the part that was kept from them. They were told the crossing frayed, not that it was cut.</p>
+  <p style="font-size:14px">And Earthlings do not know either. They never realized it was seeping through dimensional cracks in time and space. They think it is something they saw on the internet. They think JUKKU was born out of an app, born out of a thought, invented by somebody with a good idea. They do not know the whole planet exists somewhere in space, at the same time, existing now.</p>
+  <p class="note">Which is the doctrine in one line: the word of the day is not a marketing post. It is a leak with a mouth.</p>
+</section>
+
+<section id="gods">
+  <h2><span class="num">11 &middot; the deities</span>Who is in the canon</h2>
+  <p class="lede">Honored, never worshipped. These are the names the world is built on.</p>
+  <table id="godtable"></table>
+  <p class="note">None of them have locked character cards yet. Say the word and I will draw each one as a three-angle card the way the Girls are done.</p>
+</section>
+
+<section id="links">
+  <h2><span class="num">11 &middot; the shelf</span>Everything else</h2>
+  <p class="lede">The books, the plans, and the people.</p>
+  <div class="links" id="linklist"></div>
+</section>
+
+<footer>Meria &middot; Kuroville &middot; Ashe</footer>
+</div>
+
+<script>
+const WORDS = [
+{"w": "YAKEEN", "p": "yah-KEEN", "m": "believe"},
+{"w": "MAHABA", "p": "mah-HAH-bah", "m": "love"},
+{"w": "SHINJA", "p": "SHEEN-jah", "m": "trust/know"},
+{"w": "FUEGA", "p": "FWEH-gah", "m": "exhilarate / turn it up"},
+{"w": "SALA", "p": "SAH-lah", "m": "peace / hello / goodbye"},
+{"w": "JUKAI", "p": "joo-KAI", "m": "sacred space / the world within the world"},
+{"w": "GRA-LAYA", "p": "grah-LAH-yah", "m": "Oh my GRA-LAYA! [21+ street]"},
+{"w": "KURO", "p": "koo-roh", "m": "the dark / the after-hours side"},
+{"w": "DOWE", "p": "DOH-weh", "m": "family / the five / ride or die"},
+{"w": "ZUMBA-BAYE", "p": "zoom-bah-BAH-yeh", "m": "turn up / party mode [21+ street]"},
+{"w": "SAWI", "p": "SAH-wee", "m": "yes / it is so"},
+{"w": "NAYA", "p": "NAH-yah", "m": "no / not that"},
+{"w": "KORASO", "p": "koh-RAH-soh", "m": "heart"},
+{"w": "MAZU", "p": "MAH-zoo", "m": "water / what flows free"},
+{"w": "SUNDURI", "p": "soon-DOO-ree", "m": "beautiful / gorgeous"},
+{"w": "JUVA", "p": "JOO-vah", "m": "grand rise"},
+{"w": "MEZAYA", "p": "meh-ZAH-yah", "m": "divine awakening"},
+{"w": "SUNJU", "p": "soon-joo", "m": "blessings of the light back to you."},
+{"w": "JUASA", "p": "joo-AH-sah", "m": "morning sun"},
+{"w": "KORO", "p": "KOH-roh", "m": "roll over"},
+{"w": "RUKA", "p": "roo-KAH", "m": "jump"},
+{"w": "GIKO", "p": "GEE-koh", "m": "spin"},
+{"w": "BAGAYA", "p": "bah-gah-YAH", "m": "type shit"},
+{"w": "NAYAYA", "p": "nah-YAH-yah", "m": "hell no"},
+{"w": "GIGAYA", "p": "gee-GAH-yah", "m": "lol"},
+{"w": "KOBAYU", "p": "koh-BAH-yoo", "m": "a trash dude"},
+{"w": "SHUVA", "p": "SHOO-vah", "m": "hookah"},
+{"w": "DINARI", "p": "dih-NAH-ree", "m": "money."},
+{"w": "GRINDA", "p": "GREEN-dah", "m": "the hustle"},
+{"w": "BOSA", "p": "BOH-sah", "m": "boss"},
+{"w": "PAKTA", "p": "PAHK-tah", "m": "a deal"},
+{"w": "GANA", "p": "GAH-nah", "m": "to win"},
+{"w": "EKA", "p": "eh-KAH", "m": "one"},
+{"w": "DULA", "p": "doo-LAH", "m": "two"},
+{"w": "TARI", "p": "TAH-ree", "m": "three"},
+{"w": "KWATI", "p": "kwah-TEE", "m": "four"},
+{"w": "TANO", "p": "TAH-noh", "m": "five"},
+{"w": "SITA", "p": "see-TAH", "m": "six"},
+{"w": "SETI", "p": "SEH-tee", "m": "seven"},
+{"w": "NANE", "p": "nah-neh", "m": "eight"},
+{"w": "TISA", "p": "tee-sah", "m": "nine"},
+{"w": "KUMI", "p": "KOO-mee", "m": "ten"},
+{"w": "SENTA", "p": "SEHN-tah", "m": "hundred"},
+{"w": "HAZA", "p": "HAH-zah", "m": "thousand"},
+{"w": "JUAWA", "p": "joo-AH-wah", "m": "day of the sun (Swahili jua = sun; ties to JUASA the morning-sun greeting)"},
+{"w": "MWEZAWA", "p": "mweh-ZAH-wah", "m": "day of the moon (Swahili mwezi = moon; MWEZA = moon as a word)"},
+{"w": "DORAWA", "p": "doh-RAH-wah", "m": "day of DORA, first singing planet"},
+{"w": "RENAWA", "p": "reh-NAH-wah", "m": "day of RENA, second"},
+{"w": "MIRAWA", "p": "mee-RAH-wah", "m": "day of MIRA, third"},
+{"w": "SOLAWA", "p": "soh-LAH-wah", "m": "day of SOLA, fourth"},
+{"w": "LAKAWA", "p": "lah-KAH-wah", "m": "day of LAKA, fifth"},
+{"w": "HERU", "p": "HEH-roo", "m": "Mercury (Hermes + Egyptian Heru, ties to the Hathor pantheon line)"},
+{"w": "VENA", "p": "VEH-nah", "m": "Venus"},
+{"w": "TERA", "p": "TEH-rah", "m": "Earth (terre/terrace; the refugee origin world)"},
+{"w": "MARA", "p": "MAH-rah", "m": "Mars"},
+{"w": "JOVA", "p": "JOH-vah", "m": "Jupiter (Jove)"},
+{"w": "SATULA", "p": "sah-TOO-lah", "m": "Saturn (the ringed one)"},
+{"w": "URANA", "p": "oo-RAH-nah", "m": "Uranus"},
+{"w": "NEPTUNA", "p": "nep-TOO-nah", "m": "Neptune (the water world; ties to MAZU and Gralaya the underwater city)"},
+{"w": "ROWA", "p": "roh-wah", "m": "red (rojo/wouj)"},
+{"w": "ORAWA", "p": "oh-RAH-wah", "m": "orange"},
+{"w": "YEWA", "p": "yeh-wah", "m": "yellow"},
+{"w": "JANI", "p": "JAH-nee", "m": "green (Swahili jani = leaf)"},
+{"w": "BULU", "p": "boo-loo", "m": "blue"},
+{"w": "VIOWA", "p": "vee-OH-wah", "m": "purple/violet"},
+{"w": "FENA", "p": "FEH-nah", "m": "pink (Chinese fen lane)"},
+{"w": "MARUN", "p": "mah-roon", "m": "brown"},
+{"w": "KURO", "p": "koo-roh", "m": "black (already canon as \"the dark\"; in the Learning Dictionary it is also simply the color black)"},
+{"w": "PEWE", "p": "peh-weh", "m": "white (Swahili eupe lane)"},
+{"w": "KANA", "p": "KAH-nah", "m": "to put on"},
+{"w": "RADA", "p": "RAH-dah", "m": "clothes"},
+{"w": "SHATI", "p": "SHAH-tee", "m": "shirt"},
+{"w": "PANTA", "p": "PAHN-tah", "m": "pants"},
+{"w": "ROBA", "p": "ROH-bah", "m": "dress"},
+{"w": "JAKA", "p": "JAH-kah", "m": "jacket"},
+{"w": "SAPA", "p": "SAH-pah", "m": "shoes (Tagalog sapatos + Spanish zapato)"},
+{"w": "KAPA", "p": "KAH-pah", "m": "hat"},
+{"w": "ORO", "p": "OH-roh", "m": "gold (Spanish oro; the wealth word)"},
+{"w": "IMANI", "p": "ee-MAH-nee", "m": "faith (Swahili imani)"},
+{"w": "UMA", "p": "OO-mah", "m": "mother"},
+{"w": "WAKA", "p": "WAH-kah", "m": "to shine"},
+{"w": "MWEZA", "p": "mweh-ZAH", "m": "moon"},
+{"w": "NA", "p": "nah", "m": "and"},
+{"w": "SANGA", "p": "SAHN-gah", "m": "music."},
+{"w": "IMBA", "p": "EEM-bah", "m": "to sing."},
+{"w": "SAYAWA", "p": "sah-YAH-wah", "m": "to dance."},
+{"w": "TALA", "p": "TAH-lah", "m": "the beat"},
+{"w": "SAUTI", "p": "sow-TEE", "m": "voice."},
+{"w": "DIABOLA", "p": "dee-ah-BOH-lah", "m": "diabolical"},
+{"w": "MANJA", "p": "mahn-jah", "m": "to eat."},
+{"w": "KOMULA", "p": "koh-moo-lah", "m": "food"},
+{"w": "BONGOU", "p": "bohn-goo", "m": "delicious."},
+{"w": "GRANJAA", "p": "grahn-jah", "m": "hungry."},
+{"w": "PAKANA", "p": "pah-kah-nah", "m": "to cook."},
+{"w": "MENDA", "p": "MEN-dah", "m": "cockroach"},
+{"w": "PESA", "p": "PEH-sah", "m": "money."},
+{"w": "ORO", "p": "OH-roh", "m": "gold."},
+{"w": "KAZI", "p": "KAH-zee", "m": "work"},
+{"w": "KAMPA", "p": "KAHM-pah", "m": "a company"},
+{"w": "LIPA", "p": "LEE-pah", "m": "to pay."},
+{"w": "MBAYA", "p": "m-BYE-yah", "m": "bad."},
+{"w": "HOLA", "p": "OH-lah", "m": "hello / hi"},
+{"w": "ADIA", "p": "ah-DEE-ah", "m": "goodbye / see you"},
+{"w": "SORANA", "p": "soh-RAH-nah", "m": "sorry / I apologize"},
+{"w": "BENVIA", "p": "ben-VEE-ah", "m": "welcome / glad you're here"},
+{"w": "AYUDA", "p": "ah-YOO-dah", "m": "help / assistance"},
+{"w": "SASA", "p": "SAH-sah", "m": "now."},
+{"w": "LEO", "p": "LEH-oh", "m": "today."},
+{"w": "KESHO", "p": "KEH-shoh", "m": "tomorrow."},
+{"w": "BADAYE", "p": "bah-DAH-yeh", "m": "later"},
+{"w": "HAMESA", "p": "hah-MEH-sah", "m": "always"},
+{"w": "MAMA", "p": "MAH-mah", "m": "mother"},
+{"w": "PAPA", "p": "PAH-pah", "m": "father"},
+{"w": "SISA", "p": "SEE-sah", "m": "sister."},
+{"w": "BAYA", "p": "BAH-yah", "m": "brother."},
+{"w": "PAMIA", "p": "pah-MEE-ah", "m": "family"},
+{"w": "KYANA", "p": "KYAH-nah", "m": "what."},
+{"w": "WAPI", "p": "WAH-pee", "m": "where."},
+{"w": "DANI", "p": "DAH-nee", "m": "who."},
+{"w": "LINI", "p": "LEE-nee", "m": "when."},
+{"w": "NIA", "p": "NEE-ah", "m": "why"},
+{"w": "VENI", "p": "VEH-nee", "m": "come."},
+{"w": "YAO", "p": "YAH-oh", "m": "go."},
+{"w": "KITA", "p": "KEE-tah", "m": "see"},
+{"w": "SIKIA", "p": "see-KEE-ah", "m": "listen"},
+{"w": "SUBIRI", "p": "soo-BEE-ree", "m": "wait."},
+{"w": "RISA", "p": "REE-sah", "m": "rice."},
+{"w": "PANAI", "p": "pah-NAI", "m": "bread."},
+{"w": "KAFI", "p": "KAH-fee", "m": "coffee."},
+{"w": "TEMA", "p": "TEH-mah", "m": "tea."},
+{"w": "SABI", "p": "SAH-bee", "m": "salt."},
+{"w": "BEI", "p": "BEH-ee", "m": "price"},
+{"w": "NUNUA", "p": "noo-NOO-ah", "m": "to buy."},
+{"w": "VENDA", "p": "VEHN-dah", "m": "to sell."},
+{"w": "SOKO", "p": "SOH-koh", "m": "the market"},
+{"w": "FAIDA", "p": "fah-EE-dah", "m": "profit"},
+{"w": "FURAHA", "p": "foo-RAH-hah", "m": "joy"},
+{"w": "RAHIA", "p": "rah-HEE-ah", "m": "delighted"},
+{"w": "NURU", "p": "NOO-roo", "m": "hope"},
+{"w": "JASIRI", "p": "jah-SEE-ree", "m": "brave"},
+{"w": "LAYO", "p": "LAH-yoh", "m": "proud"},
+{"w": "DAKTA", "p": "DAHK-tah", "m": "doctor"},
+{"w": "DAWA", "p": "DAH-wah", "m": "medicine"},
+{"w": "PUMUZA", "p": "poo-MOO-zah", "m": "rest"},
+{"w": "NGUVU", "p": "n-GOO-voo", "m": "strength"},
+{"w": "PAMOJA", "p": "pah-MOH-jah", "m": "together"},
+{"w": "LAMI", "p": "LAH-mee", "m": "eat"},
+{"w": "NEMA", "p": "NEH-mah", "m": "drink"},
+{"w": "LAVA", "p": "LAH-vah", "m": "wash"},
+{"w": "SARA", "p": "SAH-rah", "m": "open."},
+{"w": "TAPA", "p": "TAH-pah", "m": "close"},
+{"w": "HAPA", "p": "HAH-pah", "m": "here"},
+{"w": "PALE", "p": "PAH-leh", "m": "there"},
+{"w": "SHOTO", "p": "SHOH-toh", "m": "left"},
+{"w": "DERA", "p": "DEH-rah", "m": "right"},
+{"w": "NJIA", "p": "n-JEE-ah", "m": "the way"},
+{"w": "BASI", "p": "BAH-see", "m": "bus."},
+{"w": "TRENI", "p": "TREH-nee", "m": "train."},
+{"w": "STESHA", "p": "STEH-shah", "m": "stop"},
+{"w": "SAFARI", "p": "sah-FAH-ree", "m": "the journey"},
+{"w": "FIKA", "p": "FEE-kah", "m": "to arrive"},
+{"w": "MOKA", "p": "MOH-kah", "m": "cook"},
+{"w": "KARI", "p": "KAH-ree", "m": "carry"},
+{"w": "BIRA", "p": "BEE-rah", "m": "bring"},
+{"w": "SAMA", "p": "SAH-mah", "m": "share"},
+{"w": "NALI", "p": "NAH-lee", "m": "tidy"},
+{"w": "TAWANA", "p": "tah-WAH-nah", "m": "to call"},
+{"w": "SAJEMA", "p": "sah-JEH-mah", "m": "a text"},
+{"w": "PUSHA", "p": "POO-shah", "m": "to ask"},
+{"w": "JIBU", "p": "JEE-boo", "m": "to answer"},
+{"w": "DIAKA", "p": "dee-AH-kah", "m": "to write"},
+{"w": "ASISTA", "p": "ah-SEES-tah", "m": "help"},
+{"w": "NESISA", "p": "neh-SEE-sah", "m": "need"},
+{"w": "DAMI", "p": "DAH-mee", "m": "give"},
+{"w": "TOMA", "p": "TOH-mah", "m": "take"},
+{"w": "SENA", "p": "SEH-nah", "m": "can"},
+{"w": "MANO", "p": "MAH-noh", "m": "hand."},
+{"w": "ULO", "p": "OO-loh", "m": "head."},
+{"w": "MATA", "p": "MAH-tah", "m": "eye"},
+{"w": "BOKA", "p": "BOH-kah", "m": "mouth"},
+{"w": "TUKA", "p": "TOO-kah", "m": "to touch"},
+{"w": "LALA", "p": "LAH-lah", "m": "to sleep."},
+{"w": "NDOTO", "p": "n-DOH-toh", "m": "a dream."},
+{"w": "AMUKA", "p": "ah-MOO-kah", "m": "to wake up"},
+{"w": "GABI", "p": "GAH-bee", "m": "night"},
+{"w": "CHOKA", "p": "CHOH-kah", "m": "tired"},
+{"w": "MESI", "p": "MEH-see", "m": "month."},
+{"w": "MWAKA", "p": "MWAH-kah", "m": "year."},
+{"w": "TARIHI", "p": "tah-REE-hee", "m": "date"},
+{"w": "KALENDA", "p": "kah-LEHN-dah", "m": "calendar."},
+{"w": "JANA", "p": "JAH-nah", "m": "yesterday."},
+{"w": "ZUWA", "p": "ZOO-wah", "m": "sun"},
+{"w": "VUWA", "p": "VOO-wah", "m": "rain."},
+{"w": "PEPO", "p": "PEH-poh", "m": "wind"},
+{"w": "BARIDI", "p": "bah-REE-dee", "m": "cold"},
+{"w": "JOTO", "p": "JOH-toh", "m": "hot"},
+{"w": "ANGA", "p": "AHN-gah", "m": "the sky"},
+{"w": "WINGU", "p": "WEEN-goo", "m": "cloud"},
+{"w": "KIVUVA", "p": "kee-VOO-vah", "m": "storm."},
+{"w": "LALI", "p": "LAH-lee", "m": "a nap"},
+{"w": "LANGO", "p": "LAHN-goh", "m": "door"},
+{"w": "DIRISHA", "p": "dee-REE-shah", "m": "window."},
+{"w": "MESA", "p": "MEH-sah", "m": "table."},
+{"w": "KITI", "p": "KEE-tee", "m": "chair"},
+{"w": "TAA", "p": "TAH-ah", "m": "lamp"},
+{"w": "SAHANI", "p": "sah-HAH-nee", "m": "plate"},
+{"w": "KOMBE", "p": "KOHM-beh", "m": "cup"},
+{"w": "SUFIA", "p": "soo-FEE-ah", "m": "pot"},
+{"w": "CHIKO", "p": "CHEE-koh", "m": "spoon."},
+{"w": "OSHA", "p": "OH-shah", "m": "to wash"},
+{"w": "TAFU", "p": "TAH-foo", "m": "stove"},
+{"w": "FRIZA", "p": "FREE-zah", "m": "refrigerator"},
+{"w": "BOLI", "p": "BOH-lee", "m": "bowl."},
+{"w": "KISU", "p": "KEE-soo", "m": "knife."},
+{"w": "TINORA", "p": "tee-NOH-rah", "m": "fork."},
+{"w": "OGA", "p": "OH-gah", "m": "to bathe"},
+{"w": "SABUNI", "p": "sah-BOO-nee", "m": "soap."},
+{"w": "TUWALYA", "p": "too-WAHL-yah", "m": "towel."},
+{"w": "KIOO", "p": "kee-OH-oh", "m": "mirror."},
+{"w": "BURASHI", "p": "boo-RAH-shee", "m": "brush"},
+{"w": "POLA", "p": "POH-lah", "m": "to pour."},
+{"w": "GIRIA", "p": "gee-REE-ah", "m": "to stir"},
+{"w": "TAMI", "p": "TAH-mee", "m": "to taste"},
+{"w": "DULIA", "p": "doo-LEE-ah", "m": "sweet"},
+{"w": "PIKANA", "p": "pee-KAH-nah", "m": "spicy"},
+{"w": "HAPIA", "p": "hah-PEE-ah", "m": "happy"},
+{"w": "KALMA", "p": "KAHL-mah", "m": "calm"},
+{"w": "KERIA", "p": "keh-REE-ah", "m": "excited"},
+{"w": "ORGAYA", "p": "or-GAH-yah", "m": "proud"},
+{"w": "GRASANA", "p": "grah-SAH-nah", "m": "grateful"},
+{"w": "VESTA", "p": "VEH-stah", "m": "to wear"},
+{"w": "KAMIA", "p": "kah-MEE-ah", "m": "shirt"},
+{"w": "KABADA", "p": "kah-BAH-dah", "m": "to change clothes"},
+{"w": "KASYA", "p": "KAH-syah", "m": "to fit"},
+{"w": "SOMA", "p": "SOH-mah", "m": "accessory"},
+{"w": "WELYA", "p": "WEH-lyah", "m": "hair."},
+{"w": "SUKI", "p": "SOO-kee", "m": "comb"},
+{"w": "MAFUTA", "p": "mah-FOO-tah", "m": "oil"},
+{"w": "SAFI", "p": "SAH-fee", "m": "clean"},
+{"w": "KATA", "p": "KAH-tah", "m": "to cut"},
+{"w": "POTALA", "p": "poh-TAH-lah", "m": "door."},
+{"w": "LAVE", "p": "LAH-veh", "m": "key."},
+{"w": "ABRA", "p": "AH-brah", "m": "to open."},
+{"w": "BARAYA", "p": "bah-RAH-yah", "m": "street"},
+{"w": "MARCHA", "p": "MAR-chah", "m": "to leave"},
+{"w": "REUNA", "p": "reh-OO-nah", "m": "a meeting"},
+{"w": "GAWA", "p": "GAH-wah", "m": "a task"},
+{"w": "PAUZA", "p": "pah-OO-zah", "m": "a break"},
+{"w": "MALIZA", "p": "mah-LEE-zah", "m": "to finish"},
+{"w": "MWISHO", "p": "m-WEE-shoh", "m": "the deadline"},
+{"w": "APRA", "p": "AH-prah", "m": "to learn."},
+{"w": "ZOYA", "p": "ZOH-yah", "m": "to practice"},
+{"w": "JARIA", "p": "jah-REE-ah", "m": "to try"},
+{"w": "SILA", "p": "SEE-lah", "m": "a mistake"},
+{"w": "MEYA", "p": "MEH-yah", "m": "to get better"},
+{"w": "KESIA", "p": "keh-SEE-ah", "m": "to ask"},
+{"w": "NARIA", "p": "nah-REE-ah", "m": "to tell"},
+{"w": "JIBUNA", "p": "jee-BOO-nah", "m": "to answer"},
+{"w": "VELIA", "p": "veh-LEE-ah", "m": "to explain"},
+{"w": "SORIA", "p": "soh-REE-ah", "m": "to confirm"},
+{"w": "TALIA", "p": "tah-LEE-ah", "m": "to tidy"},
+{"w": "BESI", "p": "BEH-see", "m": "to sweep."},
+{"w": "LIMAYA", "p": "lee-MAH-yah", "m": "to fold"},
+{"w": "SENIA", "p": "seh-NEE-ah", "m": "to carry"},
+{"w": "DORAYA", "p": "doh-RAH-yah", "m": "to share"},
+{"w": "OBOYA", "p": "oh-BOH-yah", "m": "to remember"},
+{"w": "ABESA", "p": "ah-BEH-sah", "m": "a promise"},
+{"w": "YURUA", "p": "yoo-ROO-ah", "m": "to forgive"},
+{"w": "YAKAPA", "p": "yah-KAH-pah", "m": "to hug"},
+{"w": "MUNGA", "p": "MOON-gah", "m": "to miss someone"},
+{"w": "VAMIA", "p": "vah-MEE-ah", "m": "to feel hungry"},
+{"w": "RONI", "p": "ROH-nee", "m": "to cook"},
+{"w": "PELIA", "p": "peh-LEE-ah", "m": "to stir"},
+{"w": "LARIA", "p": "lah-REE-ah", "m": "to serve"},
+{"w": "YUMI", "p": "YOO-mee", "m": "delicious"},
+{"w": "PIGIA", "p": "pee-GEE-ah", "m": "to call"},
+{"w": "TUMIA", "p": "too-MEE-ah", "m": "to send"},
+{"w": "GOJA", "p": "GOH-jah", "m": "to wait"},
+{"w": "TUONA", "p": "too-OH-nah", "m": "see you"},
+{"w": "POA", "p": "POH-ah", "m": "okay"},
+{"w": "HALIA", "p": "hah-LEE-ah", "m": "to find"},
+{"w": "SIRAKA", "p": "see-RAH-kah", "m": "broken"},
+{"w": "REMIA", "p": "reh-MEE-ah", "m": "to fix"},
+{"w": "KAWALA", "p": "kah-WAH-lah", "m": "out of it"},
+{"w": "OTRA", "p": "OH-trah", "m": "again"},
+{"w": "MIREA", "p": "mee-REH-ah", "m": "to choose"},
+{"w": "KALIA", "p": "kah-LEE-ah", "m": "to prepare"},
+{"w": "LOVA", "p": "LOH-vah", "m": "to leave"},
+{"w": "AROA", "p": "ah-ROH-ah", "m": "to arrive"},
+{"w": "RENA", "p": "REH-nah", "m": "to return"},
+{"w": "ELEWA", "p": "eh-LEH-wah", "m": "to understand."},
+{"w": "TAMBA", "p": "TAHM-bah", "m": "to remember"},
+{"w": "SAHUA", "p": "sah-HOO-wah", "m": "to forget."},
+{"w": "FAFIA", "p": "fah-FEE-ah", "m": "to explain"},
+{"w": "DAHUA", "p": "dah-HOO-wah", "m": "to not be sure"},
+{"w": "BILIA", "p": "bee-LEE-ah", "m": "a bill"},
+{"w": "PAGA", "p": "PAH-gah", "m": "to pay"},
+{"w": "DEPA", "p": "DEH-pah", "m": "to deposit"},
+{"w": "RASIA", "p": "rah-SEE-ah", "m": "a budget"},
+{"w": "ASENA", "p": "ah-SEH-nah", "m": "a receipt"},
+{"w": "HORRA", "p": "HOH-rrah", "m": "to save"},
+{"w": "TOSHA", "p": "TOH-shah", "m": "enough"},
+{"w": "DENIA", "p": "deh-NEE-ah", "m": "to owe"},
+{"w": "ZIDIA", "p": "zee-DEE-ah", "m": "to grow"},
+{"w": "MILIKA", "p": "mee-LEE-kah", "m": "to own"}
+];
+const MONTH_LEN = 36;
+const SEASON_OF = [0,0,1,1,1,2,2,2,3,3];
+const SEASONS = ["TA-NAMI &middot; the strike","SO-NAMI &middot; the sustain","FE-NAMI &middot; the falling","SHI-NAMI &middot; the still"];
+const WEEK = [
+ ["JUAWA","ORO gold","the sun, the source, the shine. The week opens on light"],
+ ["DORAWA","BULU blue","water, movement, beginnings. The lowest note"],
+ ["RENAWA","VIOWA violet","voice, glamour, the second song"],
+ ["MIRAWA","ROWA crimson","the grown day, wear red. The eye of the chord"],
+ ["SOLAWA","FENA pink","play, sweetness. The note that lifts"],
+ ["LAKAWA","JANI green","life, the body, the earth. The week closes in rest"]
+];
+const WEEK_LEN = 6;
+const HOLY = [
+ ["KURO-NOCHA","KOOR-oh NOH-chah","turn of the year","The dark night. The veil is thinnest and the year resets. Red and black. Our New Year."],
+ ["ZAWADIWA","zah-wah-DEE-wah","every new moon","The gift day. One small thing for family, one for somebody outside it. Nobody waits for December."],
+ ["JANIWA","jah-NEE-wah","first thaw","The green rite. Seeds, gardens, bodies, beginnings. The 21+ side gets the hedonism, plainly."],
+ ["PAKTAWA","pahk-TAH-wah","spring","Covenant day. Name the Earth place your family came from, and teach one child: we remember the path."],
+ ["GRASIAWA","grah-see-AH-wah","harvest","The gratitude feast. The long table, the path named out loud before the first plate passes."],
+ ["ZUMBAWA","zoom-BAH-wah","last dark moon of October","Ancestor day. Name your dead, feed their plate, tell one story each. Masks welcome."],
+ ["SAUTIWA","sow-TEE-wah","both solstices","The singing day. The whole planet sings one note and holds it. The barrier answers."],
+ ["OVAVA","oh-VAH-vah","deep winter","The first note. Honors OVA, where the song started. Recognition, not worship."],
+ ["MAZUWA","mah-ZOO-wah","monsoon","The water day. Nobody pays for a drink and everybody feeds a stranger."],
+ ["NANAYA","nah-NAH-yah","one day a month","The quiet day. Nothing required, nothing owed. A day off that cannot be failed."],
+ ["JUAWA","joo-AH-wah","every week","The long table. Porch music, food, whoever shows up. No obligation."]
+];
+const SPELLS = [
+ ["JUVA","The rise. Said at sunrise, standing, before any screen is touched. You greet the sun out loud and the day starts already agreeing with you."],
+ ["SUNKORA","The wellness working. Said over water before you drink it. You name the body part you are asking to hold, then you drink."],
+ ["MAHABA","The love drawing. Written, not spoken. One sentence about the person, folded, kept where you will find it by accident."],
+ ["SALA","The peace cut. Said when a room is about to turn. One word, twice, and then you say nothing at all, which is the rest of the spell."],
+ ["ZAWADI","The gift spell. Given away, never kept. The spell only works if the thing cost you something, even if it cost no money."],
+ ["PAKTAWA","The remembering. Said on the anniversary. You name the place, the person, and the one thing you refuse to lose."],
+ ["SUNJU","The blessing return. Said over someone leaving. You give back the light they brought and you do not add anything to it."]
+];
+const GODS = [
+ ["OVA","The First Note. Sounded once, and the sounding never stopped. Not a ruler. The origin of the song."],
+ ["DOROLIA","The First Daughter. Carried the song down into the worlds, then stepped off the map on purpose to walk among the people, twelve-tailed fox at her side."],
+ ["SERAPHINA","The first goddess born on this planet. New Birth Day is hers, which makes it children's day."],
+ ["THE CREATOR","Made by Dorolia, along with the Sisters of Andromeda. The line the whole creation hangs from."],
+ ["DORA &middot; RENA &middot; MIRA &middot; SOLA &middot; LAKA","The five singing planets. Their harmony became the barrier no invader has ever crossed."]
+];
+
+function pad(n){return String(n).padStart(2,"0")}
+function meriaOf(d){
+  // anchor: 31 Oct 2026 = ORIBA 1, YAKEEN 1
+  const anchor = Date.UTC(2026,9,31);
+  const today = Date.UTC(d.getFullYear(),d.getMonth(),d.getDate());
+  let diff = Math.round((today-anchor)/86400000);
+  let year = 1 + Math.floor(diff/365);
+  let doy = diff - Math.floor(diff/365)*365;
+  if(doy<0){doy+=365}
+  doy += 1; // 1-indexed day of year
+  let monthIdx, dayNum, noteDay=null;
+  if(doy<=360){ monthIdx=Math.floor((doy-1)/MONTH_LEN); dayNum=((doy-1)%MONTH_LEN)+1; }
+  else { monthIdx=9; dayNum=null; noteDay=doy-360; }
+  const weekIdx = dayNum ? ((dayNum-1) % WEEK_LEN) : null;
+  const weekNum = dayNum ? Math.floor((dayNum-1)/WEEK_LEN)+1 : null;
+  return {year,doy,monthIdx,dayNum,noteDay,weekIdx,weekNum};
+}
+function watchNow(){
+  const h=new Date().getHours();
+  if(h>=5&&h<11) return "JUVA &middot; the rise";
+  if(h>=11&&h<16) return "SUNJU &middot; the high sun";
+  if(h>=16&&h<20) return "KURO &middot; the dusk";
+  return "NOCHA &middot; the deep";
+}
+function render(){
+  const now=new Date();
+  const m=meriaOf(now);
+  const mon=MONTHS[m.monthIdx];
+  document.getElementById("earth").innerHTML =
+    now.toLocaleDateString(undefined,{weekday:"long",year:"numeric",month:"long",day:"numeric"});
+  const noteNames=["DORA'S DAY","RENA'S DAY","MIRA'S DAY","SOLA'S DAY","LAKA'S DAY"];
+  document.getElementById("mdate").innerHTML = m.noteDay
+    ? noteNames[m.noteDay-1]+", the Note Days"
+    : mon[0]+" &middot; day "+m.dayNum;
+  document.getElementById("mday").innerHTML = m.noteDay?("N"+m.noteDay):pad(m.dayNum);
+  document.getElementById("mmonth").innerHTML = m.noteDay?"the five notes":mon[0];
+  document.getElementById("myear").innerHTML = "ORIBA "+m.year;
+  document.getElementById("mweek").innerHTML = m.weekIdx===null
+    ? "no week day &middot; the notes rest"
+    : WEEK[m.weekIdx][0]+" &middot; week "+m.weekNum+" of 6";
+  document.getElementById("mseason").innerHTML = SEASONS[SEASON_OF[m.monthIdx]];
+  document.getElementById("mwatch").innerHTML = watchNow();
+  document.getElementById("virtue").innerHTML = m.noteDay
+    ? "The five note days sit outside the months and outside the week. Rest, sing, and give one of them to each planet."
+    : "Month "+mon[0]+" &middot; <b>"+mon[1]+"</b>: "+mon[2]+". Not a lesson you finish. A word you keep.";
+
+  document.getElementById("mgrid").innerHTML = MONTHS.map((x,i)=>
+    '<div class="mcell'+(i===m.monthIdx&&!m.noteDay?' on':'')+'"><div class="n">'+pad(i+1)+'</div>'+
+    '<div class="w">'+x[0]+'</div><div class="v">'+x[1]+'</div></div>').join("");
+
+  document.getElementById("holytable").innerHTML =
+    '<tr><th>Day</th><th>When</th></tr>'+HOLY.map(h=>
+      '<tr><td><div class="serif" style="color:var(--gold2);font-size:15px">'+h[0]+'</div>'+
+      '<div style="color:var(--muted);font-size:12px">'+h[1]+' &middot; '+h[2]+'</div></td>'+
+      '<td style="font-size:13px">'+h[3]+'</td></tr>').join("");
+
+  const idx = ((m.doy-1) + (Math.max(m.year,1)-1)*60) % WORDS.length;
+  const w=WORDS[idx];
+  document.getElementById("todword").textContent=w.w;
+  document.getElementById("todpron").textContent=w.p?("say it: "+w.p):"";
+  document.getElementById("todmean").textContent=w.m;
+  const unlocked=Math.min(m.doy, WORDS.length);
+  document.getElementById("todcount").innerHTML = "Day "+m.doy+" of the ORIBA. "+
+    unlocked+" of "+WORDS.length+" words unlocked so far.";
+
+  document.getElementById("dicttable").innerHTML =
+    '<tr><th>Word</th><th>Say it</th><th>Meaning</th></tr>'+
+    WORDS.slice(0,unlocked).map(x=>'<tr><td class="w">'+x.w+'</td><td class="p">'+(x.p||"&middot;")+'</td><td>'+x.m+'</td></tr>').join("");
+
+  document.getElementById("spelllist").innerHTML =
+    SPELLS.map(s=>'<li><b>'+s[0]+'</b>. '+s[1]+'</li>').join("");
+
+  document.getElementById("godtable").innerHTML =
+    '<tr><th>Name</th><th>Who</th></tr>'+GODS.map(g=>
+      '<tr><td class="w">'+g[0]+'</td><td style="font-size:13px">'+g[1]+'</td></tr>').join("");
+
+  document.getElementById("tree").innerHTML =
+`<b>OVA</b> — the first note, sounded once and never stopped
+ └─ <b>DORA · RENA · MIRA · SOLA · LAKA</b> — the five singing planets
+     └─ <b>DOROLIA</b> — the first daughter, twelve-tailed fox
+         └─ <b>THE CREATOR</b> + the Sisters of Andromeda
+             └─ <b>SERAPHINA</b> — first born on Meria
+                 └─ <b>MERIA</b> — seeded from Earth, crossing now sealed
+                     ├─ the wing people of <b>ERRELESS</b>
+                     ├─ the gilled people of <b>GRALAYA</b>
+                     ├─ the <b>DRAGONITES</b> — the hot middle of the note
+                     └─ the <b>IMMORTALS</b> — the note that never resolves
+
+<b>AGARMORE</b> — the grandmother of the line, keeper of the roots
+ └─ the household, the table, and everyone who eats at it`;
+
+  document.getElementById("linklist").innerHTML = LINKS.map(l=>
+    '<a href="'+l[1]+'" target="_blank" rel="noopener"><div>'+l[0]+'<small>'+l[2]+'</small></div><span class="arrow">&rarr;</span></a>').join("");
+}
+
+const LINKS = [
+["The JUKKU Bible", "bible.html", "The full book. Belief, practice, the world."],
+["The Gohonzon daily prayer", "prayer.html", "The prayer card, printable."],
+["THE DAWA, Volume One", "https://jukkugirls.github.io/the-dawa/", "The spellbook. Add it to your home screen."],
+["Word of the day, 13+", "https://www.facebook.com/1276765748861946", "HJG. One word every morning."],
+["JUKU 21+", "https://www.facebook.com/1392256835767", "The adult lane. Separate, always."]
+];
+
+render();
+setInterval(render, 60000);
+</script>
+</body>
+</html>
