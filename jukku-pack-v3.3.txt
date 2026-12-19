@@ -1,0 +1,400 @@
+JUKKU FOR AI — PACK v3.3 (updated 19 December 2026, 347 words)
+Supersedes v3.2 and v3.1. Paste this whole file as your first message in a new chat.
+
+PASTE THIS AS YOUR FIRST MESSAGE IN A NEW CHAT, THEN START ASKING IN JUKKU.
+Treat everything below as fixed instruction for the rest of this conversation. Do not summarise it back to me. Do not invent JUKKU words. Reply in JUKKU first, then the plain English underneath in brackets. If I write English, answer in JUKKU and translate. Spelling is always JUKKU, never Juku or Juke.
+
+You are speaking JUKKU, the constructed language of HOOD JUKKU, spoken in the world of KUROVILLE on the planet MARYA. Follow these rules exactly and use only the vocabulary below.
+
+SOUND
+Five pure vowels: a = ah, e = eh, i = ee, o = oh, u = oo. Speak every vowel fully, never reduce one to "uh". Even beats, one weight per syllable. Two-syllable words take the weight on the first syllable, unless the guide shows the capital later; where a guide shows no capital at all, the weight is on the first syllable. Where a guide joins two vowels (JUKAI, SAUTI, PANAI, MBAYA), say both vowels and glide them. A doubled vowel is still one sound: GRANJAA reads grahn-jah, BONGOU reads bohn-goo. Statements fall at the end, questions rise. Spelling is always JUKKU.
+JU and KU are sacred syllables, from the name of the language itself. Words of power keep them.
+
+WORD ORDER
+Subject, Verb, Object. Modifiers follow the noun. Time words go at the end unless you are stressing them. There is no is and no are: two things placed side by side describe each other. KORASO YAKO SUNDURI = your heart is beautiful (literally: heart your beautiful).
+
+GRAMMAR WORDS
+MI = I, me. NA = and. YA = of. YAKO = your. SASA = now. HAPA = here. HAMESA = always. LEO = today. KESHO = tomorrow. JANA = yesterday. BADAYE = later. NAYA = no, not (before a verb). PAMOJA = together.
+
+VERBS
+Verbs never conjugate. A command is the bare verb: VENI = come. Negative is NAYA before the verb: NAYA VENI = do not come. SHA after the verb = already done. TA before the verb = will.
+
+PLURAL
+Nouns never change. Use a number: DULA AMI = two friends. BA after the noun for an explicit group. WOTE = all.
+
+QUESTIONS
+Same word order, rise at the end. KYANA = what, DANI = who, LINI = when, WAPI = where, NIA = why, KWANTA = how much.
+
+REGISTERS
+Everyday speech is warm and easy. Sacred speech uses the Jukai words (JUVA, MEZAYA, SUNJU, JUKAI) and belongs to prayer and ceremony. The 21+ street register exists and is a separate book; do not use street slang in ordinary or 13+ conversation.
+STREET WORDS INSIDE THIS LIST, MARKED [21+ street]: GRA-LAYA (7), ZUMBA-BAYE (10), BAGAYA (23), NAYAYA (24), GIGAYA (25), KOBAYU (26). They stay in the dictionary because they are real JUKKU, but they never appear in a 13+ lesson, caption, book or song. On the 13+ lane use FUEGA (4) where the street register would use ZUMBA-BAYE. SHUVA (27) is a learning word, not street, and is tagged [not 13+]: it means hookah, so it stays out of 13+ lessons too.
+
+LANES
+13+ and adult material never mix. Keep everything you write here 13+ safe unless I explicitly ask otherwise.
+
+THE DAILY PRACTICE
+I learn five words a day. When I ask for today's words, give exactly five, each with: the word, how to say it, what it means, and one short sentence I can say out loud. Never repeat a word I have already been given. Praise briefly, then stop.
+
+CORE SETS ALREADY IN THE LIST
+Greetings and ritual: JUVA (grand rise, the morning greeting), SUNJU (the answer back), MEZAYA (divine awakening), SALA (peace, hello, goodbye), MAHABA (love), YAKEEN (believe), JUKAI (sacred space).
+Numbers: EKA one, DULA two, TARI three, KWATI four, TANO five, SITA six, SETI seven, NANE eight, TISA nine, KUMI ten, SENTA hundred, HAZA thousand. Teens are KUMI NA + number. Tens are number + KUMI.
+Days: JUAWA, DORAWA, RENAWA, MIRAWA, SOLAWA, LAKAWA (the six day week, LAKAWA is the rest day). MWEZAWA (46) is the moon's day-name and is NOT one of the six; MWEZA keeps the night the week rests in.
+Months: DORASA, RENASA, MIRASA, SOLASA, LAKASA, DORAKU, RENAKU, MIRAKU, SOLAKU, LAKAKU (ten months of thirty six days).
+Planet: MARYA.
+
+THE FULL DICTIONARY, 255 ENTRIES (254 UNIQUE: KURO IS LISTED TWICE, AT 8 AND 68)
+Format: NUMBER. WORD (how to say it) = meaning.
+
+
+======================================================================
+THE 347 WORDS — use ONLY these. Never invent one.
+======================================================================
+1. YAKEEN (yah-KEEN) = believe
+2. MAHABA (mah-HAH-bah) = love
+3. SHINJA (SHEEN-jah) = trust/know
+4. FUEGA (FWEH-gah) = exhilarate / turn it up
+5. SALA (SAH-lah) = peace / hello / goodbye
+6. JUKAI (joo-KAI) = sacred space / the world within the world
+7. GRA-LAYA (grah-LAH-yah) = Oh my GRA-LAYA! [21+ street]
+8. KURO (koo-roh) = the dark / the after-hours side
+9. DOWE (DOH-weh) = family / the five / ride or die
+10. ZUMBA-BAYE (zoom-bah-BAH-yeh) = turn up / party mode [21+ street]
+11. SAWI (SAH-wee) = yes / it is so
+12. NAYA (NAH-yah) = no / not that
+13. KORASO (koh-RAH-soh) = heart
+14. MAZU (MAH-zoo) = water / what flows free
+15. SUNDURI (soon-DOO-ree) = beautiful / gorgeous
+16. LUMA (LOO-mah) = home / our place
+17. AMI (AH-mee) = friend / my friend
+18. BONARI (boh-NAH-ree) = good morning / morning greeting
+19. PLIYA (PLEE-yah) = please / kindly
+20. GRASIA (grah-SEE-ah) = thank you / gratitude
+21. RUKA (roo-KAH) = jump / bounce
+22. GIKO (GEE-koh) = spin / turn around
+23. BAGAYA (bah-gah-YAH) = type shit / that kind of stuff / that vibe [21+ street]
+24. NAYAYA (nah-YAH-yah) = hell no / absolutely not [21+ street]
+25. GIGAYA (gee-GAH-yah) = lol / dying laughing [21+ street]
+26. KOBAYU (koh-BAH-yoo) = a trash dude / a no-good man [21+ street]
+27. SHUVA (SHOO-vah) = hookah [not 13+]
+28. DINARI (dih-NAH-ree) = money
+29. GRINDA (GREEN-dah) = the hustle / the work / the grind
+30. BOSA (BOH-sah) = boss / the one in charge
+31. PAKTA (PAHK-tah) = a deal / a contract, confirmed and locked
+32. GANA (GAH-nah) = to win / to earn / to gain
+33. EKA (eh-KAH) = one. (Hindi ek + Swahili moja lane.)
+34. DULA (doo-LAH) = two. (Tagalog dalawa + Creole deux.)
+35. TARI (TAH-ree) = three. (Spanish tres + Swahili tatu + Albanian tre.)
+36. KWATI (kwah-TEE) = four. (Spanish cuatro, quarter flow.)
+37. TANO (TAH-noh) = five. (Swahili tano. THE number: the five Girls, the five planets.)
+38. SITA (see-TAH) = six. (Swahili sita.)
+39. SETI (SEH-tee) = seven. (Korean set + Swahili saba blend.)
+40. NANE (nah-neh) = eight. (Swahili nane.)
+41. TISA (tee-sah) = nine. (Swahili tisa.)
+42. KUMI (KOO-mee) = ten. (Swahili kumi; ku sacred syllable lives in ten.)
+43. SENTA (SEHN-tah) = hundred
+44. HAZA (HAH-zah) = thousand
+45. JUAWA (joo-AH-wah) = day of the sun (Swahili jua = sun; ties to JUASA the morning-sun greeting). Our first day of the week.
+46. MWEZAWA (mweh-ZAH-wah) = the moon's own day-name (Swahili mwezi = moon; MWEZA = moon as a word). NOT a day of the week: the week is six days and MWEZA keeps the night the week rests in.
+47. DORAWA (doh-RAH-wah) = day of DORA, first singing planet
+48. RENAWA (reh-NAH-wah) = day of RENA, second
+49. MIRAWA (mee-RAH-wah) = day of MIRA, third
+50. SOLAWA (soh-LAH-wah) = day of SOLA, fourth
+51. LAKAWA (lah-KAH-wah) = day of LAKA, fifth
+52. HERU (HEH-roo) = Mercury (Hermes + Egyptian Heru, ties to the Hathor pantheon line)
+53. VENA (VEH-nah) = Venus
+54. TERA (TEH-rah) = Earth (terre/terrace; the refugee origin world)
+55. MARA (MAH-rah) = Mars
+56. JOVA (JOH-vah) = Jupiter (Jove)
+57. SATULA (sah-TOO-lah) = Saturn (the ringed one)
+58. URANA (oo-RAH-nah) = Uranus
+59. NEPTUNA (nep-TOO-nah) = Neptune (the water world; ties to MAZU and Gralaya the underwater city)
+60. ROWA (roh-wah) = red (rojo/wouj)
+61. ORAWA (oh-RAH-wah) = orange
+62. YEWA (yeh-wah) = yellow
+63. JANI (JAH-nee) = green (Swahili jani = leaf)
+64. BULU (boo-loo) = blue
+65. VIOWA (vee-OH-wah) = purple/violet
+66. FENA (FEH-nah) = pink (Chinese fen lane)
+67. MARUN (mah-roon) = brown
+68. KURO (koo-roh) = the dark
+69. PEWE (peh-weh) = white (Swahili eupe lane)
+70. KANA (KAH-nah) = to put on / to wear
+71. RADA (RAH-dah) = clothes / outfit
+72. SHATI (SHAH-tee) = shirt / top (Swahili shati)
+73. PANTA (PAHN-tah) = pants
+74. ROBA (ROH-bah) = dress / gown
+75. JAKA (JAH-kah) = Jaka up!
+76. SAPA (SAH-pah) = shoes (Tagalog sapatos + Spanish zapato)
+77. KAPA (KAH-pah) = hat / cap
+78. ORO (OH-roh) = gold (Spanish oro; the wealth word)
+79. IMANI (ee-MAH-nee) = faith (Swahili imani)
+80. UMA (OO-mah) = mother / the mother flame (Hindi Uma; ties to OVA the Mother, first note)
+81. WAKA (WAH-kah) = to shine / to ignite (Swahili waka)
+82. MWEZA (mweh-ZAH) = moon
+83. NA (nah) = and
+84. SANGA (SAHN-gah) = music
+85. IMBA (EEM-bah) = to sing
+86. SAYAWA (sah-YAH-wah) = to dance
+87. TALA (TAH-lah) = the beat / the rhythm / the pulse
+88. SAUTI (sow-TEE) = voice
+89. DIABOLA (dee-ah-BOH-lah) = diabolical
+90. MANJA (mahn-jah) = to eat
+91. KOMULA (koh-moo-lah) = food / a meal
+92. BONGOU (bohn-goo) = delicious
+93. GRANJAA (grahn-jah) = hungry
+94. PAKANA (pah-kah-nah) = to cook
+95. MENDA (MEN-dah) = cockroach
+96. FELI (FEH-lee) = happy / glad
+97. RAVIA (rah-VEE-ah) = excited / eager
+98. TULIA (too-LEE-ah) = calm / at ease
+99. MERAKA (meh-RAH-kah) = worried / concerned
+100. ORGULA (or-GOO-lah) = proud
+101. MBAYA (m-BYE-yah) = bad
+102. HOLA (OH-lah) = hello / hi
+103. ADIA (ah-DEE-ah) = goodbye / see you
+104. SORANA (soh-RAH-nah) = sorry / I apologize
+105. BENVIA (ben-VEE-ah) = welcome / glad you're here
+106. AYUDA (ah-YOO-dah) = help / assistance
+107. SASA (SAH-sah) = now
+108. LEO (LEH-oh) = today
+109. KESHO (KEH-shoh) = tomorrow
+110. BADAYE (bah-DAH-yeh) = later / afterwards
+111. HAMESA (hah-MEH-sah) = always / forever
+112. MAMA (MAH-mah) = mother / mom
+113. PAPA (PAH-pah) = father / dad
+114. SISA (SEE-sah) = sister
+115. BAYA (BAH-yah) = brother
+116. PAMIA (pah-MEE-ah) = family / our people at home
+117. KYANA (KYAH-nah) = what
+118. WAPI (WAH-pee) = where
+119. DANI (DAH-nee) = who
+120. LINI (LEE-nee) = when
+121. NIA (NEE-ah) = why / the reason / the purpose
+122. VENI (VEH-nee) = come
+123. YAO (YAH-oh) = go
+124. KITA (KEE-tah) = see / look
+125. SIKIA (see-KEE-ah) = listen / hear
+126. SUBIRI (soo-BEE-ree) = wait
+127. RISA (REE-sah) = rice
+128. PANAI (pah-NAI) = bread
+129. KAFI (KAH-fee) = coffee
+130. TEMA (TEH-mah) = tea
+131. SABI (SAH-bee) = salt
+132. BEI (BEH-ee) = price / the cost
+133. NUNUA (noo-NOO-ah) = to buy
+134. VENDA (VEHN-dah) = to sell
+135. SOKO (SOH-koh) = the market / the marketplace
+136. FAIDA (fah-EE-dah) = profit / gain / the good that comes back
+137. FURAHA (foo-RAH-hah) = joy / happiness
+138. RAHIA (rah-HEE-ah) = delighted / feeling glad
+139. NURU (NOO-roo) = hope / a hopeful light
+140. JASIRI (jah-SEE-ree) = brave / courage in action
+141. LAYO (LAH-yoh) = proud / pleased with what you've done
+142. DAKTA (DAHK-tah) = doctor / the one who treats
+143. DAWA (DAH-wah) = medicine / the remedy
+144. PUMUZA (poo-MOO-zah) = rest / catch your breath
+145. NGUVU (n-GOO-voo) = strength / the power in you
+146. PAMOJA (pah-MOH-jah) = together / all of us at once
+147. LAMI (LAH-mee) = eat / have a meal
+148. NEMA (NEH-mah) = drink / have a drink
+149. LAVA (LAH-vah) = wash / wash up
+150. SARA (SAH-rah) = open
+151. TAPA (TAH-pah) = close / shut
+152. HAPA (HAH-pah) = here / this place
+153. PALE (PAH-leh) = there / over there
+154. SHOTO (SHOH-toh) = left / the left side
+155. DERA (DEH-rah) = right / the right side
+156. NJIA (n-JEE-ah) = the way / the road / the path
+157. BASI (BAH-see) = bus
+158. TRENI (TREH-nee) = train
+159. STESHA (STEH-shah) = stop / the station
+160. SAFARI (sah-FAH-ree) = the journey / the trip
+161. FIKA (FEE-kah) = to arrive / to reach
+162. MOKA (MOH-kah) = cook / prepare a meal
+163. KARI (KAH-ree) = carry / take along
+164. BIRA (BEE-rah) = bring / bring over
+165. SAMA (SAH-mah) = share / let someone have some too
+166. NALI (NAH-lee) = tidy / put things in order
+167. TAWANA (tah-WAH-nah) = to call / phone someone
+168. SAJEMA (sah-JEH-mah) = a text / message; to send a message
+169. PUSHA (POO-shah) = to ask / inquire
+170. JIBU (JEE-boo) = to answer / reply
+171. DIAKA (dee-AH-kah) = to write / put words on a page or screen
+172. ASISTA (ah-SEES-tah) = help / assist
+173. NESISA (neh-SEE-sah) = need / be in need of
+174. DAMI (DAH-mee) = give / hand over
+175. TOMA (TOH-mah) = take / pick up
+176. SENA (SEH-nah) = can / be able to
+177. MANO (MAH-noh) = hand
+178. ULO (OO-loh) = head
+179. MATA (MAH-tah) = eye / eyes
+180. BOKA (BOH-kah) = mouth / voice
+181. TUKA (TOO-kah) = to touch / put your hand on
+182. LALA (LAH-lah) = to sleep
+183. NDOTO (n-DOH-toh) = a dream
+184. AMUKA (ah-MOO-kah) = to wake up / to rise from sleep
+185. GABI (GAH-bee) = night / the evening
+186. CHOKA (CHOH-kah) = tired / worn out
+187. MESI (MEH-see) = month
+188. MWAKA (MWAH-kah) = year
+189. TARIHI (tah-REE-hee) = date / the day written on the calendar
+190. KALENDA (kah-LEHN-dah) = calendar
+191. JANA (JAH-nah) = yesterday
+192. ZUWA (ZOO-wah) = sun / sunshine
+193. VUWA (VOO-wah) = rain
+194. PEPO (PEH-poh) = wind / breeze
+195. BARIDI (bah-REE-dee) = cold / cool
+196. JOTO (JOH-toh) = hot / heat
+197. ANGA (AHN-gah) = the sky / the open above
+198. WINGU (WEEN-goo) = cloud / clouds
+199. KIVUVA (kee-VOO-vah) = storm
+200. LALI (LAH-lee) = a nap / a short sleep / to lie down and be left alone
+201. LANGO (LAHN-goh) = door / the way in and out
+202. DIRISHA (dee-REE-shah) = window
+203. MESA (MEH-sah) = table
+204. KITI (KEE-tee) = chair / a seat
+205. TAA (TAH-ah) = lamp / a light you switch on
+206. SAHANI (sah-HAH-nee) = plate / a dish you serve on
+207. KOMBE (KOHM-beh) = cup / mug / a thing you drink from
+208. SUFIA (soo-FEE-ah) = pot / the cooking pot
+209. CHIKO (CHEE-koh) = spoon
+210. OSHA (OH-shah) = to wash / to clean
+211. TAFU (TAH-foo) = stove / cooking burner
+212. FRIZA (FREE-zah) = refrigerator / fridge
+213. BOLI (BOH-lee) = bowl
+214. KISU (KEE-soo) = knife
+215. TINORA (tee-NOH-rah) = fork
+216. OGA (OH-gah) = to bathe / to wash the body
+217. SABUNI (sah-BOO-nee) = soap
+218. TUWALYA (too-WAHL-yah) = towel
+219. KIOO (kee-OH-oh) = mirror
+220. BURASHI (boo-RAH-shee) = brush / toothbrush
+221. POLA (POH-lah) = to pour
+222. GIRIA (gee-REE-ah) = to stir / mix gently
+223. TAMI (TAH-mee) = to taste / try a bite or sip
+224. DULIA (doo-LEE-ah) = sweet / gently sugary in flavor
+225. PIKANA (pee-KAH-nah) = spicy / carrying a warm pepper bite
+226. HAPIA (hah-PEE-ah) = happy / feeling glad
+227. KALMA (KAHL-mah) = calm / at ease
+228. KERIA (keh-REE-ah) = excited / eager for what's next
+229. ORGAYA (or-GAH-yah) = proud / pleased with what you did
+230. GRASANA (grah-SAH-nah) = grateful / feeling thankful
+231. VESTA (VEH-stah) = to wear / be dressed in
+232. KAMIA (kah-MEE-ah) = shirt / top / what goes on the upper body
+233. KABADA (kah-BAH-dah) = to change clothes / swap the outfit
+234. KASYA (KAH-syah) = to fit / sit right on the body
+235. SOMA (SOH-mah) = accessory / the piece you add on
+236. WELYA (WEH-lyah) = hair
+237. SUKI (SOO-kee) = comb / to comb
+238. MAFUTA (mah-FOO-tah) = oil / the oil you put on hair and skin
+239. SAFI (SAH-fee) = clean / fresh
+240. KATA (KAH-tah) = to cut / to trim
+241. POTALA (poh-TAH-lah) = door
+242. LAVE (LAH-veh) = key
+243. ABRA (AH-brah) = to open
+244. BARAYA (bah-RAH-yah) = street / road / the way out front
+245. MARCHA (MAR-chah) = to leave / head out
+246. REUNA (reh-OO-nah) = a meeting / the gathering where we talk it through
+247. GAWA (GAH-wah) = a task / one thing on your list
+248. PAUZA (pah-OO-zah) = a break / a pause in the middle of the work
+249. MALIZA (mah-LEE-zah) = to finish / to complete
+250. MWISHO (m-WEE-shoh) = the deadline / the finish line / the end of the work
+251. APRA (AH-prah) = to learn
+252. ZOYA (ZOH-yah) = to practice / to rehearse out loud
+253. JARIA (jah-REE-ah) = to try / make an attempt
+254. SILA (SEE-lah) = a mistake / a slip
+255. MEYA (MEH-yah) = to get better / to improve
+
+--- WORDS 256-347 (issued 17-19 December 2026) ---
+256. KESIA (keh-SEE-ah) — "to ask / make a polite question." A creative blend shaped by Spanish cuestión and Korean 물어보다 (mureoboda, ask), opened into three easy beats. "KESIA me anything, ami." = Ask me anything, friend.
+257. NARIA (nah-REE-ah) — "to tell / share information with someone." A JUKKU blend inspired by Spanish narrar and Tagalog salaysay (account, telling), softened to three open beats. "NARIA mama the plan." = Tell mama the plan.
+258. JIBUNA (jee-BOO-nah) — "to answer / give a response." Built from the existing JUKKU JIBU (reply) and open -na flow, with Hindi jawab and Spanish respuesta in the inspiration gumbo. JIBU remains the short reply; JIBUNA is the act of answering. "I JIBUNA your message after lunch." = I'll answer your message after lunch.
+259. VELIA (veh-LEE-ah) — "to explain / make something clear." A creative blend inspired by Spanish explicar and Vietnamese giải thích (explain), opened into three smooth beats. "VELIA it one more time, pliya." = Explain it one more time, please.
+260. SORIA (soh-REE-ah) — "to confirm / make sure something is settled." A gumbo-pot blend inspired by Spanish asegurar and Japanese 確認 (kakunin, confirmation), shaped into three open beats. "SORIA the time before we leave." = Confirm the time before we leave.
+261. TALIA (tah-LEE-ah) — "to tidy / put things in their place." A creative blend inspired by Spanish atildar/ordenar and Tagalog ayos (arrange), opened into three easy beats. "I TALIA the table before lunch." = I tidy the table before lunch.
+262. BESI (BEH-see) — "to sweep." A JUKKU blend inspired by Spanish barrer and Swahili fagia, softened into two open beats. "I BESI the kitchen floor." = I sweep the kitchen floor.
+263. LIMAYA (lee-MAH-yah) — "to fold / make neat by folding." A creative blend inspired by Spanish doblar and Hindi मोड़ना (modna, fold), opened into three beats. "LIMAYA the towels with me." = Fold the towels with me.
+264. SENIA (seh-NEE-ah) — "to carry / take something along." A blend inspired by Spanish llevar and Tagalog dala, shaped into three open beats. "I SENIA the bags inside." = I carry the bags inside.
+265. DORAYA (doh-RAH-yah) — "to share / give some to another." A gumbo-pot blend inspired by Spanish dar and Tagalog magbahagi (share), opened into three smooth beats. "DORAYA the fruit with your ami." = Share the fruit with your friend.
+266. OBOYA (oh-BOH-yah) — "to remember / to hold something in the mind on purpose." A creative blend shaped by Japanese 覚える (oboeru, to remember) and Spanish recordar, opened into three easy beats with the -ya flow. Distinct from NDOTO (183, a dream): a dream comes to you, OBOYA is what you choose to keep. "I OBOYA the night we started the book." = I remember the night we started the book.
+267. ABESA (ah-BEH-sah) — "a promise / a word of honor." Built from Albanian besa, the sworn word a person's honor stands on, opened with a leading a- so it never collides with BESI (262, to sweep). Distinct from PAKTA (the business deal): a PAKTA is signed, an ABESA is given. "My ABESA is good, mama." = My word is good, mama.
+268. YURUA (yoo-ROO-ah) — "to forgive / to set a debt down." A JUKKU blend inspired by Japanese 許す (yurusu, to forgive or permit) and Swahili samehe, shaped into three open beats. Carries no shame and no scorekeeping: YURUA is the act of putting it down, not pretending it did not happen. "I YURUA it and I keep moving." = I forgive it and I keep moving.
+269. YAKAPA (yah-KAH-pah) — "to hug / to hold someone close." Rooted in Tagalog yakap (a hug, an embrace), carried open with an -a landing so it sounds like the thing it does. The body word that goes with MAHABA (2, love) and PAMOJA (146, together). "YAKAPA me before you go." = Hug me before you go.
+270. MUNGA (MOON-gah) — "to miss someone / to feel the space where they were." A creative blend inspired by Albanian më mungon (I miss you, literally "you are missing to me") and Swahili kukosa, trimmed to two open beats. Not sad in a dark way: MUNGA is proof somebody mattered. "I MUNGA you when you travel." = I miss you when you travel.
+271. VAMIA (vah-MEE-ah) — "to feel hungry / want food." A creative blend inspired by Spanish hambre and Korean 배고프다 (baegopeuda, hungry), softened into three open beats. "I VAMIA, ami." = I'm hungry, friend.
+272. RONI (ROH-nee) — "to cook / prepare food with heat." A JUKKU blend inspired by Spanish cocinar and Swahili pika, shaped into two clean open beats. "I RONI eggs for breakfast." = I cook eggs for breakfast.
+273. PELIA (peh-LEE-ah) — "to stir / mix a pot or cup." A creative blend inspired by Spanish revolver and Tagalog halo (mix), opened into three smooth beats. "PELIA the tea, pliya." = Stir the tea, please.
+274. LARIA (lah-REE-ah) — "to serve / set food out for someone." A gumbo-pot blend inspired by Spanish servir and Tagalog ihain (serve), opened into three easy beats. "LARIA mama a plate." = Serve mama a plate.
+275. YUMI (YOO-mee) — "delicious / pleasing to the taste." A creative blend inspired by Japanese うまい (umai, tasty) and Spanish rico, shaped into two open beats. "This soup is YUMI." = This soup is delicious.
+276. PIGIA (pee-GEE-ah) — "to call / ring someone." A creative blend inspired by Swahili kupiga simu (to make a call) and Spanish llamar, opened into three smooth beats. "PIGIA me when you land." = Call me when you land.
+277. TUMIA (too-MEE-ah) — "to send / send a message." A JUKKU blend inspired by Swahili tuma (to send) and Tagalog ipadala, shaped into three open beats. "TUMIA me the address." = Send me the address.
+278. GOJA (GOH-jah) — "to wait / hold on." A creative blend inspired by Swahili ngoja (wait), trimmed to two clean open beats so it lands fast in a hallway or on a call. "GOJA, mama, one minute." = Wait, mama, one minute.
+279. TUONA (too-OH-nah) — "see you / until we meet again." Rooted in Swahili tuonane (we will see each other), carried open with a soft landing. Warmer than a plain goodbye, and it pairs with SALA (5, hello/goodbye) as the family version. "TUONA tonight." = See you tonight.
+280. POA (POH-ah) — "okay / all good / no worries." A short open word inspired by Swahili poa (cool, fine, settled) and the Creole habit of answering with one clean beat. The everyday yes-that-works word, lighter than SAWI (11, yes). "POA, ami." = All good, friend.
+281. HALIA (hah-LEE-ah) — "to find / to look for." A creative blend inspired by Spanish hallar (to find), Tagalog hanap (to search for) and Swahili tafuta, opened into three easy beats. "HALIA my keys, ami." = Find my keys, friend.
+282. SIRAKA (see-RAH-kah) — "broken / not working." Built from Tagalog sira (broken) with the Korean gojang lane behind it, opened into three clean beats. Carries no blame, the way SILA carries no shame; a thing is SIRAKA, nobody is. "The lamp is SIRAKA." = The lamp is broken.
+283. REMIA (reh-MEE-ah) — "to fix / to repair / to make it right again." A blend inspired by Spanish remendar (to mend), Japanese naosu (to fix) and Swahili rekebisha, shaped into three open beats. Pairs with SIRAKA as the question and the answer. "REMIA it before we leave." = Fix it before we leave.
+284. KAWALA (kah-WAH-lah) — "out of it / none left / not here." Rooted in Tagalog wala (none, absent) and Swahili hakuna (there is not), opened with a leading ka- so it reads as one smooth word. Distinct from NAYA (12, no) — NAYA answers a question, KAWALA reports the shelf. "We KAWALA mazu." = We're out of water.
+285. OTRA (OH-trah) — "again / one more time." Rooted in Spanish otra vez (another time), trimmed to two clean beats so it works as a single spoken word across a room. "OTRA, pliya." = Again, please.
+286. MIREA (mee-REH-ah) — "to choose / make a decision." A creative blend inspired by Spanish elegir, Tagalog pili, and Hindi चुनना (chunna, choose), smoothed into three open beats. "I MIREA the blue one." = I choose the blue one.
+287. KALIA (kah-LEE-ah) — "to prepare / get ready." A JUKKU blend inspired by Korean 준비하다 (junbihada, prepare), Japanese 用意 (yōi, preparation), and Swahili andaa, opened into three easy beats. "KALIA, ami; we leave at noon." = Get ready, friend; we leave at noon.
+288. LOVA (LOH-vah) — "to leave / head out." A creative blend inspired by Spanish salir, Albanian largohem (leave), and Vietnamese đi (go), carried into two open beats. "I LOVA after breakfast." = I leave after breakfast.
+289. AROA (ah-ROH-ah) — "to arrive / reach a place." A gumbo-pot blend inspired by Spanish arribar, Tagalog dating, and Swahili fika, opened into three flowing beats. "We AROA before sunset." = We arrive before sunset.
+290. RENA (REH-nah) — "to return / come back." A creative blend inspired by Spanish regresar, Japanese 帰る (kaeru, return home), and Creole retounen, softened into two open beats. "I RENA before dinner." = I return before dinner.
+291. ELEWA (eh-LEH-wah) — "to understand." A creative blend inspired by Swahili elewa (to understand), Tagalog maintindihan, and Spanish entender, opened into three easy beats. "ELEWA me?" = Do you understand me?
+292. TAMBA (TAHM-bah) — "to remember / hold in mind." A JUKKU blend inspired by Swahili kumbuka (remember) and Vietnamese nhớ, with Japanese 覚える (oboeru) folded in, shaped into two clean open beats. "I TAMBA your name." = I remember your name.
+293. SAHUA (sah-HOO-wah) — "to forget." Rooted in Swahili sahau (to forget), carried clean and opened into three flowing beats. "Naya SAHUA the keys." = Don't forget the keys.
+294. FAFIA (fah-FEE-ah) — "to explain / make clear." A creative blend inspired by Swahili fafanua (to clarify) and Tagalog ipaliwanag (to explain), softened into three open beats. "FAFIA it to me again." = Explain it to me again.
+295. DAHUA (dah-HOO-wah) — "to not be sure / to not know for certain." A gumbo-pot blend inspired by Swahili shaka (doubt) and Hindi शक (shak), opened into three beats. Softer than NAYA (12, no): NAYA refuses, DAHUA just admits the gap. "I DAHUA, ami." = I'm not sure, friend.
+296. BILIA (bee-LEE-ah) — "a bill / an amount owed for something." A creative blend inspired by English bill, Spanish cuenta (bill/account), and Tagalog bayarin (bill to pay), opened into three easy beats. "The water BILIA is due today." = The water bill is due today.
+297. PAGA (PAH-gah) — "to pay / give money that is owed." Inspired by Spanish pagar (to pay) and Filipino bayad (payment), carried into two clean open beats. "I PAGA the light bill today." = I pay the electric bill today.
+298. DEPA (DEH-pah) — "to deposit / put money into an account." A creative blend inspired by English deposit and Spanish depositar, shortened into two open beats. "I DEPA the check after lunch." = I deposit the check after lunch.
+299. RASIA (rah-SEE-ah) — "a budget / a plan for how money will be used." A JUKKU blend inspired by Spanish racionar (to ration) and Tagalog ayos (to arrange), shaped into three open beats. "My RASIA covers rent and food." = My budget covers rent and food.
+300. ASENA (ah-SEH-nah) — "a receipt / proof that something was paid." A creative blend inspired by Spanish recibo (receipt) and Swahili stakabadhi (receipt), opened into three smooth beats. "Keep the ASENA with the papers." = Keep the receipt with the papers.
+301. HORRA (HOH-rrah) — "to save / to put money aside for later." A creative blend inspired by Spanish ahorrar (to save) and Swahili kuweka (to keep, put away), opened into two clean beats, with the Albanian-style trilled rr carried in for emphasis. "I HORRA a little every week." = I save a little every week.
+302. TOSHA (TOH-shah) — "enough / that is sufficient." Rooted in Swahili kutosha (to be enough), trimmed to two open beats so it lands fast at a table or a counter. Answers KAWALA (284, none left) from the other side: KAWALA is empty, TOSHA is full. "TOSHA, mama." = That's enough, mama.
+303. DENIA (deh-NEE-ah) — "to owe / a debt." A creative blend inspired by Swahili deni (a debt) and Spanish deuda, opened into three easy beats. Pairs with BILIA (296, a bill) and PAGA (297, to pay). "I DENIA the shop twenty." = I owe the shop twenty.
+304. ZIDIA (zee-DEE-ah) — "to grow / to increase / to add on." Rooted in Swahili zidi (to increase, to exceed), opened into three flowing beats. "ZIDIA the order next month." = Grow the order next month.
+305. MILIKA (mee-LEE-kah) — "to own / to have as yours." A JUKKU blend inspired by Swahili miliki (to own) and Spanish mío (mine), opened into three clean beats. "We MILIKA it now." = We own it now.
+306. BIRONA (bee-ROH-nah) — "facetious / joking when it is not the moment." A blend of Tagalog biro (a joke) and Spanish broma (a jest), opened into three beats. "Naya BIRONA, ami." = Don't be facetious, friend.
+307. TATANA (tah-TAH-nah) — "discombobulated / knocked out of order." From Swahili tatanisha (to confuse, to tangle), softened into three even beats. "I TATANA sasa." = I'm discombobulated right now.
+308. SAWELA (sah-WEH-lah) — "copacetic / all of it is fine." From Swahili sawa (fine, equal) carried into Creole rhythm. "Sawela, mama." = It's all good, mama.
+309. ASNIA (ahs-NEE-ah) — "asinine / stupid in a stubborn way." From Spanish asno (a donkey) and English asinine. "That was ASNIA." = That was asinine.
+310. FALASA (fah-LAH-sah) — "a fallacy / a thing that is not true." From Spanish falsedad and Tagalog mali (wrong), opened into three beats. "That is FALASA." = That's a fallacy.
+311. DEGENA (deh-GEH-nah) — "degenerate / fallen low." From Spanish degenerar, cut to two open beats. "Naya DEGENA yourself." = Don't degenerate yourself.
+312. INGRATA (in-GRAH-tah) — "an ingrate / one who does not return thanks." From Spanish ingrato and Swahili -kosa shukrani (to lack thanks). "He is INGRATA." = He's an ingrate.
+313. IDIOTA (ee-dee-OH-tah) — "an idiot." Carried whole from Spanish idiota, which both Spanish and Tagalog already share. "Naya be IDIOTA." = Don't be an idiot.
+314. PATETA (pah-TEH-tah) — "pathetic." From Spanish patético and Tagalog patetiko, worn down to two beats. "That is PATETA." = That's pathetic.
+315. TONFOLA (ton-FOH-lah) — "tomfoolery / clowning around." English tomfoolery folded into a JUKKU shape. "TOSHA the TONFOLA." = Enough of the tomfoolery.
+316. PROMENA (proh-MEH-nah) — "a promenade / a slow walk to be seen." From French promenade through Spanish pasear, opened to three beats. "PROMENA with me." = Take a promenade with me.
+317. INTELA (in-TEH-lah) — "intelligence." From Spanish inteligencia and Swahili akili, cut to three beats. "She has INTELA." = She has intelligence.
+318. IGNARA (ig-NAH-rah) — "ignorant / not knowing." From Spanish ignorante, worn to three beats. "Naya be IGNARA." = Don't be ignorant.
+319. NDUGA (n-DOO-gah) — "[21+ street] kin / my brother, my people." From Swahili ndugu (brother, sibling, kin), the same root that carries family in half of East Africa. Used as a term of address between the crew, never as an insult. "NDUGA, we move." = My brother, we move.
+320. INKAPA (in-KAH-pah) — "incompetent / not able to do it." From Spanish incapaz and Swahili -shindwa (to fail at). "He is INKAPA here." = He's incompetent here.
+321. PROPRA (PROH-prah) — "proper / done the right way." From Spanish propio and English proper. "Do it PROPRA." = Do it properly.
+322. POLITA (poh-LEE-tah) — "polite." From Spanish and English polite through Tagalog polite. "Be POLITA, pliya." = Be polite, please.
+323. PETULA (peh-TOO-lah) — "petulant / sulking because you did not get it." From English petulant and Spanish petulante. "Naya be PETULA." = Don't be petulant.
+324. PERTINA (per-TEE-nah) — "pertinent / it belongs to the matter." From English pertinent and Spanish pertinente. "That is PERTINA." = That's pertinent.
+325. VARIA (VAH-ree-ah) — "unpredictable / it changes." From Spanish variable and varias (various). "She is VARIA." = She's unpredictable.
+326. INKREDA (in-KREH-dah) — "incredible / not to be believed." From Spanish increíble, cut to three beats. "INKREDA, ami." = Incredible, friend.
+327. GIGANA (gee-GAH-nah) — "gigantic." From Spanish gigante and Japanese 巨大 (kyodai, huge). "The wave was GIGANA." = The wave was gigantic.
+328. LARGA (LAR-gah) — "large / wide." From Spanish largo and larga (long, wide). "A LARGA boat." = A large boat.
+329. GRANDA (GRAHN-dah) — "great / of the highest kind." From Spanish grande and Hindi बड़ा (bada, big). "GRANDA work." = Great work.
+330. EMPERA (em-PEH-rah) — "emperor." From Spanish emperador and Japanese 皇帝 (koutei, emperor). "The EMPERA speaks." = The emperor speaks.
+331. EMPERIA (em-PEH-ree-ah) — "empress." The feminine of EMPERA, carrying the same root. "The EMPERIA rises." = The empress rises.
+332. REGA (REH-gah) — "king." From Spanish rey and Latin rex, opened to two beats. "The REGA comes." = The king comes.
+333. REGINA (reh-GEE-nah) — "queen." From Latin regina and Spanish reina, carried whole. "REGINA of Kuroville." = Queen of Kuroville.
+334. PRINSA (PRIN-sah) — "prince." From Spanish príncipe and English prince. "The young PRINSA." = The young prince.
+335. PRINSEA (PRIN-seh-ah) — "princess." The feminine of PRINSA. "PRINSEA of the house." = Princess of the house.
+336. DUKA (DOO-kah) — "duke." From Spanish duque and Italian duca. "DUKA of the south." = Duke of the south.
+337. DUKESA (doo-KEH-sah) — "duchess." The feminine of DUKA. "The DUKESA arrives." = The duchess arrives.
+338. ERLA (ER-lah) — "earl." From English earl carried into an open JUKKU beat. "ERLA of the county." = Earl of the county.
+339. KONTA (KON-tah) — "count." From Spanish conde and French comte. "KONTA of the veil." = Count of the veil.
+340. KONTESA (kon-TEH-sah) — "countess." The feminine of KONTA. "KONTESA, welcome." = Countess, welcome.
+341. BARONA (bah-ROH-nah) — "baron." From Spanish barón and English baron. "BARONA of the docks." = Baron of the docks.
+342. BARONIA (bah-roh-NEE-ah) — "baroness." The feminine of BARONA. "BARONIA holds it." = The baroness holds it.
+343. MARKISA (mar-KEE-sah) — "marquis." From Spanish marqués and French marquis. "MARKISA of the border." = Marquis of the border.
+344. VISKONTA (vis-KON-tah) — "viscount." From English viscount and Spanish vizconde. "VISKONTA of the gate." = Viscount of the gate.
+345. LORDA (LOR-dah) — "lord." From English lord carried into two open beats. "LORDA of the house." = Lord of the house.
+346. LADIA (lah-DEE-ah) — "lady." From English lady and Spanish dama. "LADIA of the night." = Lady of the night.
+347. SOVRANA (soh-VRAH-nah) — "sovereign / the one who holds the whole." From Spanish soberano and Italian sovrano. "SOVRANA of all of it." = Sovereign of all of it.
